@@ -1,299 +1,91 @@
-<div align="center">
+<h1 align="center">Hi 👋, I'm Rudra Goel</h1>
+<h3 align="center">B.Tech CSE Student | C++ | Web Development | Open Source Learner</h3>
 
-# `RUDRA // DIGITAL LAB`
-
-### `Computer Science Student · Builder · Experimenter`
-
-<br>
-
-```text
-╭──────────────────────────────────────────────────────────────╮
-│                                                              │
-│   SYSTEM STATUS .............. ● ONLINE                      │
-│   CURRENT MODE ............... BUILD                         │
-│   PRIMARY LANGUAGE ........... C++                           │
-│   SECONDARY WORLD ............ WEB                           │
-│   CURIOSITY LEVEL ............ ∞                             │
-│                                                              │
-╰──────────────────────────────────────────────────────────────╯
-```
-
-<br>
-
-**I don't just learn technology.  
-I experiment with it.**
-
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Learning+Data+Structures+%26+Algorithms;Web+Development+Enthusiast;Always+Learning+Something+New!" />
+</p>
 
 ---
 
-## `01 // SIGNAL`
+## 🚀 About Me
 
-> **Hey, I'm Rudra.**
+🎓 B.Tech Computer Science Engineering Student
 
-I'm a Computer Science Engineering student interested in the space where **code, creativity and ideas collide.**
+💻 Currently learning **C++, Data Structures & Algorithms**
 
-Right now, my world revolves around:
+🌐 Exploring **HTML, CSS, JavaScript & React**
 
-`C++` → `DSA` → `Web Development` → `JavaScript` → `React`
+🎨 Visual Media Department Member at **E-Cell ABES Engineering College**
 
-I'm still early in the journey — which is exactly what makes it interesting.
+📚 Passionate about coding, technology and problem solving
 
-```text
-LEARN
-  ↓
-BUILD
-  ↓
-BREAK
-  ↓
-DEBUG
-  ↓
-UNDERSTAND
-  ↓
-BUILD BETTER
-  ↺
-```
+🌱 Currently improving my development and GitHub skills
 
 ---
 
-## `02 // CURRENT EXPERIMENT`
-
-### 🧪 `PROJECT: BECOMING A BETTER DEVELOPER`
-
-**Objective**
-
-> Turn programming knowledge into things that actually work.
-
-**Experiments currently running:**
-
-```text
-[████████████████░░░░]  C++ / DSA
-[██████████████░░░░░░]  Web Development
-[███████████░░░░░░░░░]  JavaScript
-[████████░░░░░░░░░░░░]  React
-[█████░░░░░░░░░░░░░░░]  Open Source
-```
-
-**Status:** `IN PROGRESS`
-
----
-
-# `03 // THE TOOLBOX`
-
-<div align="center">
+## 🛠 Tech Stack
 
 ### Languages
-
-<img src="https://skillicons.dev/icons?i=cpp,html,css,js" />
-
-<br><br>
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,react" />
-
-</div>
-
----
-
-# `04 // ARCHIVE`
-
-Things I've built, broken, fixed and learned from.
-
-<br>
-
-### `01` — 📺 YouTube Interface
-
-A front-end recreation of the YouTube interface created while exploring HTML & CSS.
-
-`HTML` `CSS`
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
 
 ---
 
-### `02` — 🌐 Web Experiments
+## 📈 GitHub Stats
 
-A collection of college projects and experiments with web technologies.
+<p align="center">
 
-`HTML` `CSS` `JavaScript`
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=rudragoel25-code&show_icons=true&theme=tokyonight&hide_border=true"/>
 
----
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=rudragoel25-code&theme=tokyonight&hide_border=true"/>
 
-### `03` — 🧠 C++ Playground
-
-My programming journey documented through code — from basic problems to data structures and algorithms.
-
-`C++` `DSA`
+</p>
 
 ---
 
-### `04` — 🚀 More coming...
+## 💻 Most Used Languages
 
-```text
-██████████████████████░░░░░░░░  73%
-
-Ideas are compiling...
-```
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rudragoel25-code&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
-# `05 // SKILL TREE`
+## 📌 Current Goals
 
-```text
-                         RUDRA
-                           │
-            ┌──────────────┼──────────────┐
-            ↓              ↓              ↓
-          CODE           BUILD          CREATE
-            │              │              │
-        ┌───┴───┐      ┌───┴───┐      ┌───┴───┐
-        ↓       ↓      ↓       ↓      ↓       ↓
-       C++     DSA    HTML    CSS    Design   Ideas
-        │       │      │       │
-        └───┬───┘      └───┬───┘
-            ↓              ↓
-       Problem Solving   Web Dev
-            │              │
-            └──────┬───────┘
-                   ↓
-             FULL STACK
-              `LOCKED`
-```
+- 🔥 Master Data Structures & Algorithms
+- 🚀 Build Full Stack Web Projects
+- 🌟 Contribute to Open Source
+- 💼 Prepare for Software Development Roles
 
 ---
 
-# `06 // SIDE QUESTS`
+## 🤝 Connect with Me
 
-Programming is only one part of the game.
-
-### 🎨 Visual Media
-
-Exploring the intersection of **design, video, technology and storytelling.**
-
-### 💡 Entrepreneurship
-
-Interested in **startups, ideas and building things that solve real problems.**
-
-### 🎬 Content
-
-Experimenting with creative ways to communicate ideas through digital media.
-
----
-
-# `07 // CURRENTLY LOADING`
-
-```text
-┌────────────────────────────────────────────────────────────┐
-│                                                            │
-│  > mastering DSA............................. [LOADING]   │
-│  > improving C++............................. [LOADING]   │
-│  > building better web projects............. [LOADING]   │
-│  > learning React............................ [LOADING]   │
-│  > exploring full stack...................... [QUEUED]    │
-│  > contributing to open source.............. [QUEUED]    │
-│                                                            │
-└────────────────────────────────────────────────────────────┘
-```
-
----
-
-# `08 // 2026 MISSION`
-
-```text
-              ┌───────────────────────┐
-              │     LEVEL UP          │
-              └───────────┬───────────┘
-                          ↓
-                 ┌────────────────┐
-                 │   MASTER DSA   │
-                 └───────┬────────┘
-                         ↓
-                 ┌────────────────┐
-                 │ BUILD PROJECTS │
-                 └───────┬────────┘
-                         ↓
-                 ┌────────────────┐
-                 │ LEARN FULLSTACK│
-                 └───────┬────────┘
-                         ↓
-                 ┌────────────────┐
-                 │ OPEN SOURCE    │
-                 └───────┬────────┘
-                         ↓
-                 ┌────────────────┐
-                 │ BUILD SOMETHING│
-                 │    USEFUL      │
-                 └────────────────┘
-```
-
----
-
-# `09 // DEVELOPER PHILOSOPHY`
-
-<div align="center">
-
-### **"If I don't know how it works, I'll build it until I do."**
-
-<br>
-
-`Curiosity > Comfort`
-
-`Consistency > Motivation`
-
-`Projects > Tutorials`
-
-`Progress > Perfection`
-
-</div>
-
----
-
-# `10 // GITHUB TRANSMISSION`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rudragoel25-code&theme=github-dark&hide_border=true&area=true" width="95%">
-
-</div>
-
----
-
-# `11 // FIND ME`
-
-<div align="center">
+<p align="left">
 
 <a href="https://github.com/rudragoel25-code">
-
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
-
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github">
 </a>
-
-&nbsp;
 
 <!-- Add your LinkedIn -->
-<a href="YOUR_LINKEDIN_URL">
-
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-
+<!--
+<a href="https://linkedin.com/in/your-link">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin">
 </a>
+-->
 
-</div>
+</p>
 
 ---
 
-<div align="center">
-
-```text
-╭──────────────────────────────────────────────╮
-│                                              │
-│       END OF TRANSMISSION                    │
-│                                              │
-│       but the experiment continues...       │
-│                                              │
-╰──────────────────────────────────────────────╯
-```
-
-### `RUDRA // DIGITAL LAB`
-
-**Build something. Break something. Learn something. 🚀**
-
-</div>
+<p align="center">
+⭐ Thanks for visiting my profile! ⭐
+</p>
