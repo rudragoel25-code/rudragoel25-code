@@ -30,16 +30,43 @@
 
 ---
 
-### PROJECTS / IN THE OPEN
+### PROJECTS / BUILT & SHIPPED
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://github.com/rudragoel25-code/CampusSphere">
+<img src="https://img.shields.io/badge/01%20%E2%80%94%20CAMPUSSPHERE-0b1220?style=for-the-badge&labelColor=0e7490" alt="CampusSphere — open repository" />
+</a>
+<br /><br />
+<strong>CampusSphere</strong><br />
+Campus life, connected.<br /><br />
+<a href="https://github.com/rudragoel25-code/CampusSphere">VIEW PROJECT ↗</a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://github.com/rudragoel25-code/Security-Incident-Detection">
+<img src="https://img.shields.io/badge/02%20%E2%80%94%20SECURITY%20INCIDENT%20DETECTION-0b1220?style=for-the-badge&labelColor=7c3aed" alt="Security Incident Detection — open repository" />
+</a>
+<br /><br />
+<strong>Security Incident Detection</strong><br />
+Signals in. Threats out.<br /><br />
+<a href="https://github.com/rudragoel25-code/Security-Incident-Detection">VIEW PROJECT ↗</a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://github.com/rudragoel25-code/YouTube-Clone">
+<img src="https://img.shields.io/badge/03%20%E2%80%94%20YOUTUBE%20CLONE-0b1220?style=for-the-badge&labelColor=dc2626" alt="YouTube Clone — open repository" />
+</a>
+<br /><br />
+<strong>YouTube Clone</strong><br />
+A familiar video experience, rebuilt.<br /><br />
+<a href="https://github.com/rudragoel25-code/YouTube-Clone">VIEW PROJECT ↗</a>
+</td>
+</tr>
+</table>
 
 <div align="center">
-<a href="https://github.com/rudragoel25-code/Web-Designing-II"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rudragoel25-code&repo=Web-Designing-II&theme=tokyonight&hide_border=true" alt="Web-Designing-II repository card" /></a>
-<a href="https://github.com/rudragoel25-code/rudragoel25-code.github.io"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rudragoel25-code&repo=rudragoel25-code.github.io&theme=tokyonight&hide_border=true" alt="GitHub Pages repository card" /></a>
-</div>
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rudragoel25-code&bg_color=070b1a&color=5eead4&line=22d3ee&point=f8fafc&area=true&hide_border=true" width="96%" alt="Contribution activity graph" />
+<img src="https://ghchart.rshah.org/22d3ee/rudragoel25-code" width="96%" alt="GitHub contribution calendar" />
 
 <a href="https://github.com/rudragoel25-code"><img src="https://github-readme-stats.vercel.app/api?username=rudragoel25-code&show_icons=true&hide_border=true&bg_color=070b1a&title_color=5eead4&text_color=cbd5e1&icon_color=22d3ee&rank_icon=github" height="165" alt="GitHub statistics" /></a>
 <a href="https://github.com/rudragoel25-code"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rudragoel25-code&layout=compact&hide_border=true&bg_color=070b1a&title_color=5eead4&text_color=cbd5e1" height="165" alt="Most used languages" /></a>
@@ -49,3 +76,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5eead4,50:0e7490,100:070b1a&height=110&section=footer" width="100%" alt="" />
 
 </div>
+
+
+
