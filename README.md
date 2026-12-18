@@ -1,91 +1,56 @@
-<h1 align="center">Hi 👋, I'm Rudra Goel</h1>
-<h3 align="center">B.Tech CSE Student | C++ | Web Development | Open Source Learner</h3>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:0e7490,100:22d3ee&height=210&section=header&text=Rudra%20Goel&fontSize=54&fontColor=f8fafc&fontAlignY=38&desc=Code%20%2B%20curiosity%20%2B%20creative%20energy&descAlignY=60&descSize=17" width="100%" alt="Rudra Goel — code, curiosity, creative energy" />
+  <h3>Computer Science student · Web development · C++ & problem solving</h3>
+  <p><a href="https://github.com/rudragoel25-code">GitHub</a> · <a href="https://github.com/rudragoel25-code?tab=repositories">Explore my repositories</a></p>
+</div>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Learning+Data+Structures+%26+Algorithms;Web+Development+Enthusiast;Always+Learning+Something+New!" />
+---
+
+## 👋 A little about me
+
+I’m a B.Tech Computer Science student building my foundation in software development—one project, one concept, and one commit at a time. I enjoy the mix of logic and visual craft that goes into making useful things for the web.
+
+- 🎓 Studying Computer Science Engineering
+- 🧠 Learning **C++**, data structures, and algorithms
+- 🌐 Exploring **HTML, CSS, JavaScript, and React**
+- 🎨 Part of the **Visual Media Department at E-Cell, ABES Engineering College**
+- 🌱 Focused on building projects and growing as a developer
+
+## 🧭 What I’m working toward
+
+```text
+C++ & DSA  ━━━━━━━━━━━●────  learning by solving
+Web        ━━━━━━━━━●──────  turning ideas into interfaces
+Open source ━━━━━━●────────  finding ways to contribute
+```
+
+## 🧰 My current toolkit
+
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-0f172a?style=for-the-badge&logo=cplusplus&logoColor=22d3ee" alt="C++" />
+  <img src="https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5&logoColor=fb923c" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css3&logoColor=60a5fa" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=facc15" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=67e8f9" alt="React" />
 </p>
 
----
+## 🗂 A few things on my GitHub
 
-## 🚀 About Me
+| Repository | What it represents |
+| --- | --- |
+| [Web-Designing-II](https://github.com/rudragoel25-code/Web-Designing-II) | A hands-on web design project |
+| [rudragoel25-code.github.io](https://github.com/rudragoel25-code/rudragoel25-code.github.io) | My GitHub Pages site |
+| [Programming-CLASS](https://github.com/rudragoel25-code/Programming-CLASS) | Programming practice and learning |
 
-🎓 B.Tech Computer Science Engineering Student
+## 🎯 Next milestones
 
-💻 Currently learning **C++, Data Structures & Algorithms**
+- Get more fluent with data structures and algorithms
+- Build complete, polished web projects
+- Make my first open-source contributions
 
-🌐 Exploring **HTML, CSS, JavaScript & React**
-
-🎨 Visual Media Department Member at **E-Cell ABES Engineering College**
-
-📚 Passionate about coding, technology and problem solving
-
-🌱 Currently improving my development and GitHub skills
-
----
-
-## 🛠 Tech Stack
-
-### Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rudragoel25-code&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=rudragoel25-code&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-## 💻 Most Used Languages
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rudragoel25-code&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-## 📌 Current Goals
-
-- 🔥 Master Data Structures & Algorithms
-- 🚀 Build Full Stack Web Projects
-- 🌟 Contribute to Open Source
-- 💼 Prepare for Software Development Roles
-
----
-
-## 🤝 Connect with Me
-
-<p align="left">
-
-<a href="https://github.com/rudragoel25-code">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github">
-</a>
-
-<!-- Add your LinkedIn -->
-<!--
-<a href="https://linkedin.com/in/your-link">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin">
-</a>
--->
-
-</p>
-
----
-
-<p align="center">
-⭐ Thanks for visiting my profile! ⭐
-</p>
+<div align="center">
+  <br />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0f172a&height=2" width="70%" alt="" />
+  <p><i>Thanks for stopping by — I’m always learning, building, and improving.</i></p>
+  <img src="https://komarev.com/ghpvc/?username=rudragoel25-code&style=flat&color=0e7490&label=PROFILE+VIEWS" alt="Profile views" />
+</div>
