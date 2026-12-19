@@ -1,0 +1,21 @@
+{
+  "username": "rudragoel25-code",
+  "name": "RUDRA",
+  "role": "CSE student building software through projects",
+  "location": "",
+  "avatar": "avatar.jpg",
+  "accent": "#E1141A",
+  "about": [
+    {"date":"NOW", "message":"Building CampusSphere and exploring security tooling"},
+    {"date":"LEARNING", "message":"C++, data structures, algorithms and React"},
+    {"date":"SHIPPED", "message":"CampusSphere · Security Incident Detection · YouTube Clone"},
+    {"date":"IN PROGRESS", "message":"Building skills through hands-on projects"}
+  ],
+  "stack": ["C++", "HTML", "CSS", "JavaScript", "React", "Git", "GitHub", "VS Code"],
+  "projects": [
+    {"name":"CampusSphere", "repo":"CampusSphere", "description":"A student project, collaboration and career-growth app.", "language":"Dart / Flutter", "tags":["CAMPUS", "COLLABORATION"]},
+    {"name":"Security Incident Detection", "repo":"security-incident-detection", "description":"A Python analyzer that detects suspicious events in structured logs.", "language":"Python", "tags":["SECURITY", "SOC"]},
+    {"name":"YouTube Clone", "repo":"Youtube-clone", "description":"A YouTube interface recreation built as a web project.", "language":"HTML", "tags":["UI", "VIDEO"]}
+  ],
+  "links": [{"label":"GITHUB", "url":"https://github.com/rudragoel25-code"}]
+}
