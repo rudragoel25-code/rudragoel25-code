@@ -1,20 +1,21 @@
 {
   "username": "rudragoel25-code",
   "name": "RUDRA",
-  "role": "Computer Science student · Web developer in progress",
-  "location": "ABES Engineering College",
+  "role": "CSE student building software through projects",
+  "location": "",
+  "avatar": "avatar.jpg",
   "accent": "#E1141A",
   "about": [
     {"date":"NOW", "message":"Building CampusSphere and exploring security tooling"},
     {"date":"LEARNING", "message":"C++, data structures, algorithms and React"},
     {"date":"SHIPPED", "message":"CampusSphere · Security Incident Detection · YouTube Clone"},
-    {"date":"2024", "message":"Started the software engineering journey"}
+    {"date":"IN PROGRESS", "message":"Building skills through hands-on projects"}
   ],
   "stack": ["C++", "HTML", "CSS", "JavaScript", "React", "Git", "GitHub", "VS Code"],
   "projects": [
-    {"name":"CampusSphere", "repo":"CampusSphere", "description":"A campus-focused project built to bring student life together.", "language":"JavaScript", "tags":["CAMPUS", "WEB"]},
-    {"name":"Security Incident Detection", "repo":"Security-Incident-Detection", "description":"A project exploring the detection of security incidents.", "language":"Python", "tags":["SECURITY", "DETECTION"]},
-    {"name":"YouTube Clone", "repo":"YouTube-Clone", "description":"A video-sharing interface recreated as a web project.", "language":"HTML", "tags":["UI", "VIDEO"]}
+    {"name":"CampusSphere", "repo":"CampusSphere", "description":"A student project, collaboration and career-growth app.", "language":"Dart / Flutter", "tags":["CAMPUS", "COLLABORATION"]},
+    {"name":"Security Incident Detection", "repo":"security-incident-detection", "description":"A Python analyzer that detects suspicious events in structured logs.", "language":"Python", "tags":["SECURITY", "SOC"]},
+    {"name":"YouTube Clone", "repo":"Youtube-clone", "description":"A YouTube interface recreation built as a web project.", "language":"HTML", "tags":["UI", "VIDEO"]}
   ],
   "links": [{"label":"GITHUB", "url":"https://github.com/rudragoel25-code"}]
 }
