@@ -12,11 +12,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img src="profile/cards/projects-heading-light.svg" width="100%" alt="Projects heading"/></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="CampusSphere: A student project, collaboration and career-growth app."/></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="Security Incident Detection: A Python analyzer that detects suspicious events in structured logs."/></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="YouTube Clone: A YouTube interface recreation built as a web project."/></picture>
+<table width="100%"><tbody><tr><td width="50%" valign="top"><a href="https://github.com/rudragoel25-code/CampusSphere"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="100%" alt="CampusSphere: A student project, collaboration and career-growth app."/></picture></a></td><td width="50%" valign="top"><a href="https://github.com/rudragoel25-code/security-incident-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="100%" alt="Security Incident Detection: A Python analyzer that detects suspicious events in structured logs."/></picture></a></td></tr><tr><td width="50%" valign="top"><a href="https://github.com/rudragoel25-code/Youtube-clone"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="100%" alt="YouTube Clone: A YouTube interface recreation built as a web project."/></picture></a></td><td width="50%"></td></tr></tbody></table>
 
 <a href="https://github.com/rudragoel25-code"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="23%" alt="GITHUB"/></picture></a> 
 
