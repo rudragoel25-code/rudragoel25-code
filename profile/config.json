@@ -13,9 +13,9 @@
   ],
   "stack": ["C++", "HTML", "CSS", "JavaScript", "React", "Git", "GitHub", "VS Code"],
   "projects": [
-    {"name":"CampusSphere", "repo":"CampusSphere", "description":"A student project, collaboration and career-growth app.", "language":"Dart / Flutter", "tags":["CAMPUS", "COLLABORATION"]},
-    {"name":"Security Incident Detection", "repo":"security-incident-detection", "description":"A Python analyzer that detects suspicious events in structured logs.", "language":"Python", "tags":["SECURITY", "SOC"]},
-    {"name":"YouTube Clone", "repo":"Youtube-clone", "description":"A YouTube interface recreation built as a web project.", "language":"HTML", "tags":["UI", "VIDEO"]}
+    {"name":"CampusSphere", "repo":"CampusSphere", "icon":"campus", "description":"A student project, collaboration and career-growth app.", "language":"Dart / Flutter", "tags":["CAMPUS", "COLLABORATION"]},
+    {"name":"Security Incident Detection", "repo":"security-incident-detection", "icon":"shield", "description":"A Python analyzer that detects suspicious events in structured logs.", "language":"Python", "tags":["SECURITY", "SOC"]},
+    {"name":"YouTube Clone", "repo":"Youtube-clone", "icon":"play", "description":"A YouTube interface recreation built as a web project.", "language":"HTML", "tags":["UI", "VIDEO"]}
   ],
   "links": [{"label":"GITHUB", "url":"https://github.com/rudragoel25-code"}]
 }
