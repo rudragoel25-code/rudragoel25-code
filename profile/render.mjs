@@ -48,7 +48,7 @@ async function main(){fs.mkdirSync(path.join(here,'cards'),{recursive:true});
  md+='<table width="100%"><tbody><tr><td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="100%" alt="GitHub statistics"/></picture></td><td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="100%" alt="Programming language breakdown"/></picture></td></tr></tbody></table>\n\n';
  picture('streak','Contribution year graph');
  c.projects.forEach((p,i)=>{const n=i+1;md+=`<a href="https://github.com/${esc(c.username)}/${esc(p.repo)}"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-${n}-dark.svg"><img src="profile/cards/project-${n}-light.svg" width="100%" alt="${esc(p.name)} project: ${esc(p.description)}"/></picture></a>\n\n`});
- md+='<p align="center">';c.links.forEach((l,i)=>{if(i)md+=' &nbsp;·&nbsp; ';md+=`<a href="${esc(l.url)}">${esc(l.label)}</a>`});md+='</p>\n\n</div>\n';fs.writeFileSync(path.join(root,'README.md'),md);
+ md+='<p align="center">';c.links.forEach((l,i)=>{if(i===5)md+='<br/>';else if(i)md+=' &nbsp;·&nbsp; ';md+=`<a href="${esc(l.url)}">${esc(l.label)}</a>`});md+='</p>\n\n</div>\n';fs.writeFileSync(path.join(root,'README.md'),md);
 }
 main().catch(e=>{console.error(e);process.exitCode=1});
 

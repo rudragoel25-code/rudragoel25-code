@@ -16,6 +16,6 @@
 
 <a href="https://github.com/rudragoel25-code/Youtube-clone"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="100%" alt="YouTube Clone project: A YouTube interface recreation built as a web project."/></picture></a>
 
-<p align="center"><a href="https://rudragoel25-code.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://github.com/rudragoel25-code">GitHub</a></p>
+<p align="center"><a href="https://rudragoel25-code.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://github.com/rudragoel25-code">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/iamrudragoel/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/rudra._goel/">Instagram</a> &nbsp;·&nbsp; <a href="mailto:rudragoel25@gmail.com">Contact</a><br/><a href="https://leetcode.com/u/Rudra_Goel25/">LeetCode</a> &nbsp;·&nbsp; <a href="https://www.hackerrank.com/profile/rudragoel25">HackerRank</a> &nbsp;·&nbsp; <a href="https://www.codechef.com/users/rudra_goel25">CodeChef</a> &nbsp;·&nbsp; <a href="https://www.geeksforgeeks.org/profile/rudragzrqp">GeeksforGeeks</a></p>
 
 </div>

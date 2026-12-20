@@ -19,6 +19,13 @@
   ],
   "links": [
     {"label":"Portfolio", "url":"https://rudragoel25-code.github.io/"},
-    {"label":"GitHub", "url":"https://github.com/rudragoel25-code"}
+    {"label":"GitHub", "url":"https://github.com/rudragoel25-code"},
+    {"label":"LinkedIn", "url":"https://www.linkedin.com/in/iamrudragoel/"},
+    {"label":"Instagram", "url":"https://www.instagram.com/rudra._goel/"},
+    {"label":"Contact", "url":"mailto:rudragoel25@gmail.com"},
+    {"label":"LeetCode", "url":"https://leetcode.com/u/Rudra_Goel25/"},
+    {"label":"HackerRank", "url":"https://www.hackerrank.com/profile/rudragoel25"},
+    {"label":"CodeChef", "url":"https://www.codechef.com/users/rudra_goel25"},
+    {"label":"GeeksforGeeks", "url":"https://www.geeksforgeeks.org/profile/rudragzrqp"}
   ]
 }
