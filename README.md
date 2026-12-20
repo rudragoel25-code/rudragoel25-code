@@ -16,8 +16,6 @@
 
 <a href="https://github.com/rudragoel25-code/Youtube-clone"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="100%" alt="YouTube Clone project: A YouTube interface recreation built as a web project."/></picture></a>
 
-<a href="https://github.com/rudragoel25-code"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="23%" alt="GITHUB"/></picture></a> 
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="Git push status"/></picture>
+<p align="center"><a href="https://rudragoel25-code.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://github.com/rudragoel25-code">GitHub</a></p>
 
 </div>
