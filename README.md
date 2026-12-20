@@ -10,8 +10,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution year graph"/></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img src="profile/cards/projects-heading-light.svg" width="100%" alt="Projects heading"/></picture>
-
 <a href="https://github.com/rudragoel25-code/CampusSphere"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="100%" alt="CampusSphere project: A student project, collaboration and career-growth app."/></picture></a>
 
 <a href="https://github.com/rudragoel25-code/security-incident-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="100%" alt="Security Incident Detection project: A Python analyzer that detects suspicious events in structured logs."/></picture></a>
